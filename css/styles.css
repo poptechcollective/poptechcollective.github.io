@@ -1,0 +1,91 @@
+:root {
+  --color-bg: #F9E05A;
+  --color-accent: #F23500;
+  --color-text: #1A1A1A;
+
+  --font-display: "Montserrat", "Arial Black", sans-serif;
+  --font-mono: "DM Mono", "Courier New", monospace;
+
+  --fs-logo: clamp(1.6rem, 2.6vw, 2.2rem);
+  --fs-title: clamp(3rem, 7.5vw, 6.5rem);
+  --fs-body: clamp(0.95rem, 1.4vw, 1.15rem);
+
+  --space-page: clamp(1.5rem, 4vw, 2.5rem);
+  --space-stack: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-page) 1.25rem;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-body);
+  text-align: center;
+  -webkit-font-smoothing: antialiased;
+  font-weight: 300;
+}
+
+.logo {
+  height: 32px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-stack);
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-title);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  -webkit-text-stroke: 2px var(--color-accent);
+}
+
+.hero__title span {
+  display: block;
+}
+
+.hero__tagline {
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+}
+
+.social-handle {
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.2em;
+  transition:
+    color 0.3s ease-in,
+    text-decoration-color 0.3s ease-in;
+}
+
+.social-handle:hover,
+.social-handle:focus-visible {
+  color: var(--color-accent);
+  text-decoration-color: currentColor;
+}
